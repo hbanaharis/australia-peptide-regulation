@@ -2,7 +2,7 @@
 
 Tracking TGA peptide regulatory developments, parliamentary inquiries, safety alerts, and anticipated regulations in Australia. Updated daily.
 
-## Latest Briefing — 3 December 2026
+## Latest Briefing — 6 December 2026
 
 ### Parliamentary Inquiry (commenced 26 November 2026)
 
@@ -58,6 +58,13 @@ Independent MP Monique Ryan backed the inquiry but is pushing for wider terms of
 - [TGA — Counterfeit retatrutide alert (14 Sep 2026)](https://www.tga.gov.au/news/safety-alerts) via TGA peptide products page
 - [TGA — Melanotan II alert (17 Aug 2026)](https://www.tga.gov.au/news/safety-alerts) via TGA peptide products page
 - [NT News — oesophageal tear case](https://www.news.com.au/lifestyle/fitness/parliamentary-inquiry-launched-into-online-peptide-prescribing-amid-rising-health-and-safety-concerns/news-story/b9de756d5b68ed2622fa5bd245e7f895) (21 Nov 2026)
+
+### Independent Testing and Market Quality Concerns
+
+A 7NEWS investigation (5–6 December 2026) reported findings from Ozcanium Analytics, a Sydney laboratory testing approximately 120 peptide samples per week. The lab has identified products containing no detectable advertised peptide, substantially incorrect amounts, entirely different compounds, sugars, polyethylene glycol, dye-like substances, and in one case lidocaine (local anaesthetic) in place of advertised HGH. Certificates of Analysis provided by sellers may not match products received. The report also identified Pepscan Australia as a website falsely claiming TGA licensing and NATA accreditation for peptide testing (wrong ABN, no TGA licence, not NATA-registered, undeliverable email, apparently AI-generated content).
+
+**Sources:**
+- [7NEWS — Peptide warning for Australians amid claims of a fake testing website and impure products being sold online](https://7news.com.au/lifestyle/health-wellbeing/peptide-warning-for-australians-amid-claims-of-a-fake-testing-website-and-impure-products-being-sold-online--c-23242973) (5–6 Dec 2026)
 
 ### Enforcement Actions
 
