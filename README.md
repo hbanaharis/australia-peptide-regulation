@@ -2,7 +2,7 @@
 
 Tracking TGA peptide regulatory developments, parliamentary inquiries, safety alerts, and anticipated regulations in Australia. Updated daily.
 
-## Latest Briefing — 6 December 2026
+## Latest Briefing — 10 December 2026
 
 ### Parliamentary Inquiry (commenced 26 November 2026)
 
@@ -78,6 +78,16 @@ A 7NEWS investigation (5–6 December 2026) reported findings from Ozcanium Anal
 - [TGA media release — BioV8 court action (28 Sep 2026)](https://www.tga.gov.au/news/media-releases) via TGA peptide products page
 - [TGA media release — NSW seizure with influencer link (17 Aug 2026)](https://www.tga.gov.au/news/media-releases) via TGA peptide products page
 - [TGA media release — $2M seizure with Border Force/Victoria Police (10 Jun 2026)](https://www.tga.gov.au/news/media-releases/tga-strengthens-compliance-focus-unapproved-peptide-products-part-evolving-risk-response) (10 Jun 2026)
+
+### Coronial Findings and Prescribing Standards (Richard Norton death)
+
+Victorian Coroner David Ryan handed down findings on 28 October 2026 into the 30 March 2025 death of actor Richard Norton. The Coroner found the death was triggered by injection of prescribed but unapproved compounded peptides CJC-1295 and ipamorelin, which caused an anaphylactic reaction and cardiac arrest. Norton had administered roughly twice the prescribed dose. The Coroner recommended the TGA review the benefits and risks of these peptides and consider further restrictions, including possible reclassification to Schedule 10.
+
+A December 2026 Mills Oakley analysis reported that a Medical Board independent expert found the prescribing doctor’s clinical care met the reasonably expected standard in the specific circumstances (experience, patient history, informed consent documenting anaphylaxis risk), despite insufficient evidence of safety or efficacy. Board action (caution and conditions) addressed only inadequate record-keeping, not the decision to prescribe the peptides.
+
+**Sources:**
+- [Mills Oakley — Victorian Coroner’s case analysis](https://www.millsoakley.com.au/insights/victorian-coroners-case-medical-practitioner-may-meet-the-required-standard-of-care-when-prescribing-unapproved-peptides/) (8 December 2026)
+- Coroners Court of Victoria finding (28 October 2026); contemporaneous reporting by The Guardian and ABC News
 
 ### Health Impacts
 
