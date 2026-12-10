@@ -2,7 +2,17 @@
 
 Tracking TGA peptide regulatory developments, parliamentary inquiries, safety alerts, and anticipated regulations in Australia. Updated daily.
 
-## Latest Briefing — 10 December 2026
+## Latest Briefing — 11 December 2026
+
+### TGA Scheduling: Retatrutide now Schedule 4 (effective 11 December 2026)
+
+On 10 December 2026 the TGA published a final decision adding **retatrutide** as a new Schedule 4 (Prescription Only Medicine) entry in the Poisons Standard, effective 11 December 2026. Retatrutide remains an unapproved investigational medicine (not on the ARTG; available only in clinical trials or lawful pathways such as the Special Access Scheme). The Delegate’s decision, initiated on TGA recommendations and not referred to an expert committee, aims to support compliance and enforcement against the significant risks of unapproved, counterfeit or mislabelled products marketed as retatrutide. High border seizure volumes, multiple safety alerts, and state/territory reports of harm (including acute liver injury) were cited. Scheduling does not constitute approval. "Research use only" labels do not change regulatory status.
+
+A new Poisons Standard instrument incorporates the change.
+
+**Sources:**
+- [TGA — Notice of final decisions … retatrutide … December 2026](https://www.tga.gov.au/resources/publication/scheduling-decisions-final/notice-final-decisions-amend-current-poisons-standard-relation-retatrutide-and-new-chemical-entities-december-2026) (10 Dec 2026; effective 11 Dec 2026)
+- [TGA Notice PDF](https://www.tga.gov.au/sites/default/files/2026-12/notice-of-final-decisions-to-amend-the-current-poisons-standard-in-relation-to-retatrutide-and-new-chemical-entities-december-2026.pdf)
 
 ### Parliamentary Inquiry (commenced 26 November 2026)
 
