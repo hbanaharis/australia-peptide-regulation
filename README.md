@@ -2,7 +2,7 @@
 
 Tracking TGA peptide regulatory developments, parliamentary inquiries, safety alerts, and anticipated regulations in Australia. Updated daily.
 
-## Latest Briefing — 11 December 2026
+## Latest Briefing — 12 December 2026
 
 ### TGA Scheduling: Retatrutide now Schedule 4 (effective 11 December 2026)
 
@@ -101,12 +101,14 @@ A December 2026 Mills Oakley analysis reported that a Medical Board independent 
 
 ### Health Impacts
 
+- A *Clinical Toxicology* case series (published online 3 December 2026) describes 16 patients treated at two Australian tertiary toxicology services for toxicity after using online-sourced products labelled as retatrutide (February–October 2026). Eleven were overdoses (commonly ~10× intended dose due to administration error); three had ketoacidosis; one required ICU for severe anaphylaxis; one developed marked hepatotoxicity (peak ALT 1,444 U/L). All products obtained online. See 12 December update for details.
 - New South Wales emergency departments reportedly saw a 4,000% surge in patients presenting with complications from unapproved peptide use.
 - Victoria has had several reported cases of acute liver toxicity linked to retatrutide.
 - Western Australia: no adverse events reported at this stage, but WA Health continuing to monitor.
 - Poison centre calls in the first half of 2026 were more than triple the total for all of 2025.
 
 **Sources:**
+- Giles et al., *Clinical Toxicology* (online 3 Dec 2026) — see [updates/2026-12-12.md](updates/2026-12-12.md)
 - [Medical Forum — 4,000% NSW ED surge, Victorian liver toxicity, WA monitoring](https://www.mforum.com.au/posts/inquiry-to-examine-prescribing-practices-of-unapproved-peptides) (23 Nov 2026)
 - [Monique Ryan statement via News Hub — poison centre call volumes](https://newshub.medianet.com.au/2026/11/monique-ryan-new-peptides-inquiry-is-timely-but-must-look-wider-and-go-further/183676/) (24 Nov 2026)
 
