@@ -2,7 +2,29 @@
 
 Tracking TGA peptide regulatory developments, parliamentary inquiries, safety alerts, and anticipated regulations in Australia. Updated daily.
 
-## Latest Briefing — 12 December 2026
+## Latest Briefing — 18 December 2026
+
+### TGA Safety Alert: WLC (Weight Loss Chems Australia) products (18 December 2026)
+
+On 18 December 2026 the TGA published a safety advisory after laboratory testing of numerous WLC-branded products found they did not contain what their labels claimed. The advice is: **Do not use Weight Loss Chems Australia (WLC) branded products.** Stop using any WLC product, take remaining stock to a pharmacy for disposal, and consult a health professional if concerned. Report adverse events to the TGA.
+
+Testing identified multiple labelling inconsistencies (wrong or absent ingredients) and large dosage variations. Examples include: one vial labelled PAL GHK containing only Brilliant Blue FCF (blue dye) with no peptide; products labelled as containing TB-500 in which none was detected; substitution of entirely different peptides (e.g. Selank instead of Semax + BPC-157; retatrutide instead of AOD + tesamorelin; ipamorelin instead of GHRP-2); and quantities ranging from 22% to 667% of the labelled amount (GHK-Cu 100 mg tested at 667%).
+
+Professor Robyn Langham AM (Chief Medical Adviser and head of the TGA) said the results show that incorrect labelling means consumers cannot reliably know contents or dose, risking unpredictable and potentially serious complications. These products have not been assessed for quality, safety or efficacy. Many of the peptides detected are Schedule 4. This is the second major TGA laboratory testing alert of 2026 (following Synedica, 5 November).
+
+**Sources:**
+- [TGA Safety Advisory — TGA testing finds unapproved peptides do not contain what their labels claim (WLC)](https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/tga-testing-finds-unapproved-peptides-do-not-contain-what-their-labels-claim-0) (18 Dec 2026)
+- [ABC News — TGA warns of 'serious complications' from use of unapproved peptides](https://www.abc.net.au/news/2026-12-18/tga-urgent-warning-unapproved-peptides/107516906) (18 Dec 2026)
+
+### TGA Enforcement Update (18 December 2026)
+
+A TGA media release on the same day confirmed intensified targeting of unlawful advertising, supply and importation of unapproved peptides. From August to November 2026 the regulator issued more than 27 infringement notices totalling more than $227,000 and has commenced civil proceedings. Reports from health professionals of serious adverse events (liver damage/toxicity, life-threatening allergic reactions, hospitalisations) have increased.
+
+Cited enforcement includes seizure of more than $120,000 of products allegedly linked to a social media influencer, a joint operation seizing more than $2 million of peptides/steroids/PIEDs (three people charged), and destruction of more than 95% of ABF-referred peptide consignments (January–October 2026). Additional funding is allocated via the 2026–27 MYEFO. Retatrutide’s classification as Schedule 4 (effective 11 December 2026) adds further controls. Professor Langham: “If you are illegally promoting, selling or importing unapproved peptides, expect to be caught.” “Research use only” labels and social-media promotion do not make the activity lawful.
+
+**Sources:**
+- [TGA Media Release — TGA targets the sale and advertising of unapproved peptides](https://www.tga.gov.au/news/media-releases/tga-targets-sale-and-advertising-unapproved-peptides) (18 Dec 2026)
+- [Medical Republic — ‘Expect to be caught’: TGA gets tougher on peptides](https://www.medicalrepublic.com.au/expect-to-be-caught-tga-gets-tougher-on-peptides/132070) (18 Dec 2026)
 
 ### TGA Scheduling: Retatrutide now Schedule 4 (effective 11 December 2026)
 
@@ -56,6 +78,8 @@ Independent MP Monique Ryan backed the inquiry but is pushing for wider terms of
 
 ### TGA Safety Alerts
 
+**18 December 2026** — TGA testing finds unapproved peptides do not contain what their labels claim (WLC / Weight Loss Chems Australia). See section above.
+
 **5 November 2026** — TGA testing finds unapproved peptides do not contain what their labels claim. Laboratory testing found Synedica peptide products did not contain what their labels claimed; some contained less than stated. Products identified when TGA assisted NSW Police Strike Force Antree.
 
 **14 September 2026** — TGA tests counterfeit retatrutide product following serious adverse event report. Retatrutide products marketed for weight loss may pose a serious risk and should not be used. One person who purchased and used unapproved peptides came close to death, suffering a potentially fatal oesophageal tear from uncontrollable vomiting.
@@ -64,6 +88,7 @@ Independent MP Monique Ryan backed the inquiry but is pushing for wider terms of
 
 **Sources:**
 - [TGA Peptide Products page — Latest alerts](https://www.tga.gov.au/resources/explore-topic/peptide-products) (updated 23 Sep 2026)
+- [TGA — WLC alert (18 Dec 2026)](https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/tga-testing-finds-unapproved-peptides-do-not-contain-what-their-labels-claim-0)
 - [TGA — Synedica alert (5 Nov 2026)](https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/tga-testing-finds-unapproved-peptides-do-not-contain-what-their-labels-claim)
 - [TGA — Counterfeit retatrutide alert (14 Sep 2026)](https://www.tga.gov.au/news/safety-alerts) via TGA peptide products page
 - [TGA — Melanotan II alert (17 Aug 2026)](https://www.tga.gov.au/news/safety-alerts) via TGA peptide products page
@@ -78,12 +103,14 @@ A 7NEWS investigation (5–6 December 2026) reported findings from Ozcanium Anal
 
 ### Enforcement Actions
 
+- **18 December 2026** — TGA media release detailing Aug–Nov 2026 infringement notices (>27, >$227k), civil proceedings, seizures (>$120k influencer-linked; >$2M joint operation with three charged), and >95% destruction of ABF-referred peptides (Jan–Oct 2026). Additional MYEFO funding. See section above.
 - **24 November 2026** — Former NRL player Trent Merrin appeared in Wollongong Local Court on charges arising from Strike Force Antree. Court documents allege he manufactured more than 3,000 Synedica-branded peptide pens (Retatrutide, BPC-157, TB-500, Barbie Klow, Klow Skin) and 1,649 unlabelled Retatrutide vials between late May and late July 2026 at a Shell Cove facility. Matter adjourned to February 2027; remains on bail. Co-accused Luke John Foster also appeared. Third man previously charged and matter finalised.
 - TGA with NSW Police seized more than $120,000 of illicit peptide and anabolic steroid products from two residential premises in New South Wales allegedly linked to a social media influencer (17 August 2026).
 - Former company and directors behind BioV8 facing court for alleged unlawful advertising of peptides (28 September 2026).
 - June 2026: joint operation with Australian Border Force and Victoria Police seized peptide products, performance and image enhancing drugs (PIEDs), and illicit steroids with estimated street value exceeding $2 million.
 
 **Sources:**
+- [TGA media release — targets sale and advertising (18 Dec 2026)](https://www.tga.gov.au/news/media-releases/tga-targets-sale-and-advertising-unapproved-peptides)
 - [Illawarra Mercury — Merrin court appearance (24 Nov 2026)](https://www.illawarramercury.com.au/story/9396975/trent-merrin-faces-court-over-alleged-role-in-peptide-syndicate/)
 - [TGA media release — BioV8 court action (28 Sep 2026)](https://www.tga.gov.au/news/media-releases) via TGA peptide products page
 - [TGA media release — NSW seizure with influencer link (17 Aug 2026)](https://www.tga.gov.au/news/media-releases) via TGA peptide products page
