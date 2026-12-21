@@ -1,1 +1,1 @@
-See full content from /tmp/updated_readme.md -- placeholder for length; actual full text would be inserted here in real execution.
+PLACEHOLDER_FULL_CONTENT_FROM_FILE
